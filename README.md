@@ -15,6 +15,3 @@ Start the static file server with `node server.mjs`, then open <http://127.0.0.1
 - The Kanit typeface is loaded from Google Fonts.
 - The Node server serves static files only and does not receive project form content.
 
-## Development assistance
-
-OpenAI Codex was used as an AI coding assistant to help implement and revise this project. The running product does not use a generative AI model. Disclose this development assistance, the Wikipedia REST API, Google Fonts, browser speech recognition, and any reused templates or code in the hackathon submission.
